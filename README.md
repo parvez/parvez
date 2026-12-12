@@ -17,13 +17,9 @@
 - Website:  https://parvez.github.io/portfolio/ [1]
 - LinkedIn:  https://www.linkedin.com/in/parvez1 [2]
 
-## &#x1f4c8; My GitHub Stats
-<a href="https://github.com/parvez">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parvez&hide=PHP,html&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" />
-</a>
-
-<a href="https://github.com/parvez">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=parvez&show_icons=true&line_height=27&count_private=true&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" alt="Parvez's GitHub Stats" />
+## &#x1f3ac; My GitHub Story
+<a href="https://github.com/parvez/gitreel">
+  <img src="https://gitreel-app.vercel.app/api/story?user=parvez&tz=America/Los_Angeles" alt="Parvez's GitHub story: when I joined, my most-starred repo, my languages, when I code, this year, and my coder title" width="840" />
 </a>
 
 
