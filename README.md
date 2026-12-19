@@ -19,7 +19,7 @@
 
 ## &#x1f3ac; My GitHub Story
 <a href="https://github.com/parvez/gitreel">
-  <img src="https://gitreel-app.vercel.app/api/story/parvez?tz=America/Los_Angeles" alt="Parvez's GitHub story: when I joined, my most-starred repo, my languages, when I code, this year, and my coder title" width="840" />
+  <img src="https://gitreel.banners.sh/story/parvez?tz=America/Los_Angeles" alt="Parvez's GitHub story: when I joined, my most-starred repo, my languages, when I code, this year, and my coder title" width="840" />
 </a>
 
 
