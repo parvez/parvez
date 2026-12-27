@@ -9,7 +9,7 @@
 - 😄 Pronouns: He / Him / His
 - ⚡ Fun fact: 🤟 Love to watch any Animated Series!
 
-![GitHub Views](https://komarev.com/ghpvc/?username=parvez&color=FAC151)
+![Profile views](https://shields.banners.sh/views/parvez?color=FAC151&base=4092)
 [![typescript](https://img.shields.io/badge/React-Expert-FAC151.svg?logo=react&logoWidth=20)](https://github.com/parvez)
 
 ## 📬 Get in Touch
@@ -18,7 +18,7 @@
 - LinkedIn:  https://www.linkedin.com/in/parvez1 [2]
 
 ## &#x1f3ac; My GitHub Story
-<a href="https://github.com/parvez/gitreel">
+<a href="https://gitreel.banners.sh">
   <img src="https://gitreel.banners.sh/story/parvez?tz=America/Los_Angeles" alt="Parvez's GitHub story: when I joined, my most-starred repo, my languages, when I code, this year, and my coder title" width="840" />
 </a>
 
