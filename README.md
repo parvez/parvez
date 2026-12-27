@@ -9,7 +9,7 @@
 - 😄 Pronouns: He / Him / His
 - ⚡ Fun fact: 🤟 Love to watch any Animated Series!
 
-![Profile views](https://shields.banners.sh/views/parvez?color=FAC151&base=4092)
+![Profile views](https://shields.banners.sh/views/parvez?color=FAC151)
 [![typescript](https://img.shields.io/badge/React-Expert-FAC151.svg?logo=react&logoWidth=20)](https://github.com/parvez)
 
 ## 📬 Get in Touch
