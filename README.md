@@ -22,6 +22,26 @@
   <img src="https://gitreel.banners.sh/story/parvez?tz=America/Los_Angeles" alt="Parvez's GitHub story: when I joined, my most-starred repo, my languages, when I code, this year, and my coder title" width="840" />
 </a>
 
+## 📦 My Projects
+
+### 🏠 [Home Assistant](https://github.com/search?q=user%3Aparvez+topic%3Ahome-assistant&type=repositories)
+
+- [network_scanner](https://github.com/parvez/network_scanner): See every device on your network
+- [ac_transit](https://github.com/parvez/ac_transit): Live AC Transit buses for Alameda County
+- [aerial_watch](https://github.com/parvez/aerial_watch): Live aircraft around your home
+- [echelon_bike](https://github.com/parvez/echelon_bike): Local control for Echelon smart bikes
+- [home-assistant-snap](https://github.com/parvez/home-assistant-snap): Home Assistant Core as an unofficial snap
+
+### 🔧 Tools
+
+- [macwho](https://github.com/parvez/macwho): Find out which company made a device from its MAC address
+- [banners](https://github.com/parvez/banners): Live images for your GitHub profile
+- [connecting_waters_activity_log](https://github.com/parvez/connecting_waters_activity_log): Checks off student learning logs
+
+### 🌐 Web
+
+- [emulator](https://github.com/parvez/emulator): Run QBasic and dBase III Plus programs in your browser
+- [uscis-casetrail](https://github.com/parvez/uscis-casetrail): USCIS case tracker without tracking scripts
 
 <!--
 **parvez/parvez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -37,5 +57,3 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
-[![Copyright: All rights reserved](https://img.shields.io/badge/Copyright-All_rights_reserved-lightgrey.svg)](LICENSE)
