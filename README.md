@@ -30,6 +30,7 @@
 - [ac_transit](https://github.com/parvez/ac_transit): Live AC Transit buses for Alameda County
 - [aerial_watch](https://github.com/parvez/aerial_watch): Live aircraft around your home
 - [echelon_bike](https://github.com/parvez/echelon_bike): Local control for Echelon smart bikes
+- [ftms_treadmill](https://github.com/parvez/ftms_treadmill): Live treadmill data and map routes over Bluetooth
 - [home-assistant-snap](https://github.com/parvez/home-assistant-snap): Home Assistant Core as an unofficial snap
 
 ### 🔧 Tools
